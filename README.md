@@ -5,7 +5,7 @@ Raman spectra from NASA's Perseverance rover?
 
 Short answer: not out of the box. A standard library search that gets 98% of
 mineral groups right on lab samples drops to 19% balanced accuracy on Mars, and it
-labels most Mars rocks as glass. The main cause is a broad instrument artifact
+matches most Mars spectra to glass, opal, or other amorphous material. The main cause is a broad instrument artifact
 (the SuperCam "fiber bump") below ~560 cm⁻¹. Restricting predictions to minerals
 known from Jezero crater and skipping that region brings it to 72%. Training a 1D
 CNN on simulated Mars conditions made it more robust on lab data but worse on
